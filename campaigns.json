@@ -44,7 +44,9 @@
       "createdAt": "2026-11-28T19:36:50.688Z",
       "claimFrom": [
         "june"
-      ]
+      ],
+      "epochAnchor": "2026-11-28T22:09:36.642Z",
+      "epochOffset": 0
     },
     {
       "parentSlug": "june-2",
