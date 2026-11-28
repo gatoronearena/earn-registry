@@ -23,6 +23,27 @@
       "archivedAt": "2026-11-28T18:45:31.242Z"
     },
     {
+      "slug": "june-2",
+      "factory": "0xff5351e8f7934ad86574a0eb39a1e076be4905a6",
+      "name": "June",
+      "id": "0x34f7b28317491e3f4bc22ab948cea80f42b2baae56fbaf02e5dca23e0aa26ed4",
+      "trackedToken": "0x23c5c447d297a2d4efd9db0d3053431a173b49fd",
+      "trackedSymbol": "JUNE",
+      "rewardToken": "0x23c5c447d297a2d4efd9db0d3053431a173b49fd",
+      "rewardSymbol": "JUNE",
+      "rewardDecimals": 18,
+      "publisher": "0x58fef489dc3560343c1a554a73dcd3ec67562d49",
+      "creator": "0x58fef489dc3560343c1a554a73dcd3ec67562d49",
+      "salt": "66060515031936818877427742285925796998406923796368717391266934325154337836547",
+      "deployBlock": 101655379,
+      "budget": "10000000",
+      "dustCutoff": "100",
+      "exclusions": [],
+      "managed": true,
+      "epochDays": 1,
+      "createdAt": "2026-11-28T19:36:50.688Z"
+    },
+    {
       "slug": "red-frogs-love-raves",
       "name": "Red frogs love raves",
       "id": "0x861eec5acfea41d0233adec10ccd7fa9c6c2dc062d4dd1fc9696459eb7aeda55",
