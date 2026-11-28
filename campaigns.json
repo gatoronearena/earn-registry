@@ -41,7 +41,10 @@
       "exclusions": [],
       "managed": true,
       "epochDays": 1,
-      "createdAt": "2026-11-28T19:36:50.688Z"
+      "createdAt": "2026-11-28T19:36:50.688Z",
+      "claimFrom": [
+        "june"
+      ]
     },
     {
       "parentSlug": "june-2",
