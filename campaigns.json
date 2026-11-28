@@ -68,7 +68,9 @@
       "exclusions": [],
       "managed": true,
       "epochDays": 1,
-      "createdAt": "2026-11-28T19:43:38.723Z"
+      "createdAt": "2026-11-28T19:43:38.723Z",
+      "epochAnchor": "2026-11-27T22:09:36.642Z",
+      "epochOffset": 0
     },
     {
       "slug": "red-frogs-love-raves",
