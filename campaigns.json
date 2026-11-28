@@ -67,24 +67,6 @@
       "managed": true,
       "epochDays": 1,
       "createdAt": "2026-11-28T19:43:38.723Z"
-    },
-    {
-      "slug": "red-frogs-love-raves",
-      "name": "Red frogs love raves",
-      "id": "0x861eec5acfea41d0233adec10ccd7fa9c6c2dc062d4dd1fc9696459eb7aeda55",
-      "trackedToken": "0x1c7d9a6ba20bccfe574c94e469a8101c629143c7",
-      "trackedSymbol": "RAVE",
-      "rewardToken": "0xa479796434c668dce1881ed1e0d88fe87aadadb8",
-      "rewardSymbol": "REDFO",
-      "rewardDecimals": 18,
-      "publisher": "0xeb0cf5641d5a4a0ce31a60cccd5490b52058515a",
-      "deployBlock": 101299208,
-      "budget": "4200000",
-      "dustCutoff": "999",
-      "exclusions": [],
-      "managed": true,
-      "epochDays": 7,
-      "createdAt": "2026-11-24T23:31:10.301Z"
     }
   ],
   "factoryBlock": 101212921,
