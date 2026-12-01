@@ -102,5 +102,11 @@
   ],
   "reviewers": [
     "0x58fef489dc3560343c1a554a73dcd3ec67562d49"
+  ],
+  "joiners": [
+    {
+      "address": "0xd76eb8c470d36c3eaa28793f046eb259ff866627",
+      "joinedAt": "2026-12-01T23:18:31.974Z"
+    }
   ]
 }
