@@ -46,7 +46,8 @@
         "june"
       ],
       "epochAnchor": "2026-11-27T22:09:36.642Z",
-      "epochOffset": 0
+      "epochOffset": 0,
+      "joinedOnly": true
     },
     {
       "parentSlug": "june-2",
@@ -91,7 +92,8 @@
       "exclusions": [],
       "managed": true,
       "epochDays": 7,
-      "createdAt": "2026-11-28T20:30:59.265Z"
+      "createdAt": "2026-11-28T20:30:59.265Z",
+      "joinedOnly": true
     }
   ],
   "factoryBlock": 101212921,
