@@ -36,7 +36,7 @@
       "creator": "0x58fef489dc3560343c1a554a73dcd3ec67562d49",
       "salt": "66060515031936818877427742285925796998406923796368717391266934325154337836547",
       "deployBlock": 101655379,
-      "budget": "10000000",
+      "budget": "50000000",
       "dustCutoff": "100",
       "exclusions": [],
       "managed": true,
@@ -47,7 +47,13 @@
       ],
       "epochAnchor": "2026-11-27T22:09:36.642Z",
       "epochOffset": 0,
-      "joinedOnly": true
+      "joinedOnly": true,
+      "pendingEpochDays": 7,
+      "pendingFromEpoch": 10,
+      "endEpoch": 10,
+      "epochBudgets": {
+        "9": "10000000"
+      }
     },
     {
       "parentSlug": "june-2",
