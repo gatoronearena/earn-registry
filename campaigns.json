@@ -50,7 +50,7 @@
       "joinedOnly": true,
       "pendingEpochDays": 7,
       "pendingFromEpoch": 10,
-      "endEpoch": 10,
+      "endEpoch": 19,
       "epochBudgets": {
         "9": "10000000"
       }
